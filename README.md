@@ -1,5 +1,4 @@
 ### Olá, me chamo Cristiano Gallina!
-Em transição de carreira para Cientista de Dados.  
 Entusiasmado e engajado:  
 🧠 pelo mundo científico;   
 👨‍💼 por negócios;  
