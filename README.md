@@ -1,24 +1,38 @@
-### Olá, me chamo Cristiano Gallina!
-Entusiasmado e engajado:  
-🧠 pelo mundo científico;   
-👨‍💼 por negócios;  
-💻 por tecnologia.    
-Apaixonado por miniaturas 🚗 🛩️ e off-road.
+# Hi, I'm Cristiano Gallina! 👋
 
-<div style="display: "inline">
-  <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" />
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/embeddedc/embeddedc-original.svg" />          
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" />
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" />
-  &nbsp; <img width='50' height='50' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
-          
-          
+### AI Engineer | Machine Learning | Software Engineering
 
-##
+I'm passionate about technology, science, engineering, and building solutions that solve real-world problems.
 
-### Você também me encontra em:
-<a href="https://www.linkedin.com/in/cristianogallina" />
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+My background combines over 20 years of engineering and product development experience with hands-on work in Artificial Intelligence, Machine Learning, and software engineering.
+
+### 🚀 Areas of Interest
+
+- 🤖 Generative AI, LLMs, and Agentic AI
+- 🧠 Machine Learning and Deep Learning
+- 🔎 RAG, Vector Databases, and Semantic Search
+- ⚙️ AI-powered applications and workflow automation
+- ☁️ Cloud Computing and AI Engineering
+- 🔬 Embedded Systems, Edge AI, and TinyML
+
+### 🛠️ Technologies & Tools
+
+**Languages:** Python, SQL, C/C++
+
+**AI & Machine Learning:** PyTorch, TensorFlow, Scikit-learn, OpenCV, YOLO
+
+**Generative AI:** LangChain, LangGraph, OpenAI, RAG, MCP
+
+**Backend & Data:** FastAPI, Pandas, PySpark, PostgreSQL
+
+**Cloud & Infrastructure:** Microsoft Azure, AWS, Docker, Git
+
+### 🔗 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/cristianogallina/)
+
+---
+
+🚗 Passionate about scale models, automotive engineering, aviation, and off-road adventures.
+
+Always learning, building, and exploring new technologies!
