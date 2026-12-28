@@ -1,6 +1,6 @@
 # Hi, I'm Cristiano Gallina! 👋
 
-### AI Engineer | Machine Learning | Software Engineering
+### AI Engineer | Machine Learning
 
 I'm passionate about technology, science, engineering, and building solutions that solve real-world problems.
 
